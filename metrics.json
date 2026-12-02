@@ -1,0 +1,76 @@
+{
+ "best": "Logistic Regression",
+ "results": {
+  "Logistic Regression": {
+   "accuracy": 0.6375,
+   "precision": 0.576271186440678,
+   "recall": 0.5074626865671642,
+   "f1": 0.5396825396825397,
+   "roc_auc": 0.6785427700208634,
+   "confusion": [
+    [
+     68,
+     25
+    ],
+    [
+     33,
+     34
+    ]
+   ]
+  },
+  "Random Forest": {
+   "accuracy": 0.65625,
+   "precision": 0.6,
+   "recall": 0.5373134328358209,
+   "f1": 0.5669291338582677,
+   "roc_auc": 0.6737281335259188,
+   "confusion": [
+    [
+     69,
+     24
+    ],
+    [
+     31,
+     36
+    ]
+   ]
+  }
+ },
+ "top": [
+  [
+   "oh__ContractType_Two Year",
+   -1.387161948698925
+  ],
+  [
+   "oh__ContractType_One Year",
+   -1.2718878513478022
+  ],
+  [
+   "mm__LatePayments",
+   1.2444869540620118
+  ],
+  [
+   "mm__TenureMonths",
+   -0.4650435184251315
+  ],
+  [
+   "mm__SupportTickets",
+   0.42095289475917164
+  ],
+  [
+   "oh__Region_South",
+   0.40226334448785145
+  ],
+  [
+   "mm__TotalChargesINR",
+   -0.32229679865988214
+  ],
+  [
+   "oh__SubscriptionType_Standard",
+   0.21640196088697025
+  ]
+ ],
+ "n_train": 640,
+ "n_test": 160,
+ "base": 0.4175
+}
